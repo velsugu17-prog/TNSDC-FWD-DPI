@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link href="https://fonts.googleapis.com/css?family=Poppins:400,600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #0a192f;
+            color: #ccd6f6;
+        }
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #112240;
+            padding: 20px 40px;
+        }
+        .navbar a {
+            color: #64ffda;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .hero {
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            padding: 70px 20px 40px;
+        }
+        .profile-pic {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 5px solid #64ffda;
+            margin-bottom: 25px;
+            background: #222c3c;
+        }
+        .hero h1 {
+            color: #64ffda;
+            margin-bottom: 7px;
+        }
+        .hero p {
+            color: #8892b0;
+            margin-bottom: 18px;
+        }
+        .cta-btn {
+            background: #64ffda;
+            color: #0a192f;
+            padding: 10px 28px;
+            border: none;
+            border-radius: 25px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 14px;
+        }
+        section {
+            padding: 48px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+        h2 {
+            color: #64ffda;
+            margin-bottom: 16px;
+        }
+        .skills-list, .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 13px;
+            margin-bottom: 10px;
+        }
+        .skills-list span, .contact-links a {
+            background: #112240;
+            color: #64ffda;
+            padding: 7px 15px;
+            border-radius: 15px;
+            text-decoration: none;
+        }
+        .projects-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 18px;
+        }
+        .projects-table th, .projects-table td {
+            border: 1px solid #233554;
+            padding: 12px 7px;
+        }
+        .projects-table th {
+            background: #233554;
+        }
+        .resume {
+            background: #112240;
+            padding: 22px;
+            border-radius: 10px;
+        }
+        @media (max-width: 700px) {
+            .navbar {
+                flex-direction: column;
+                padding: 14px 6px;
+            }
+            section {
+                padding: 32px 6px;
+            }
+            .hero {
+                padding: 40px 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo" style="font-weight: bold; font-size:1.4em; color:#64ffda;">Portfolio</div>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#resume">Resume</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="profile-pic">
+<img src="https://uploads.onecompiler.io/43v7drxuw/43vh6nt2y/1000058577.jpg" alt="Profile Picture" class="profile-pic"></div>
+        <h1>Hello, it's me</h1>
+        <h2>s.sugunadevi </h2>
+        <p>And I'm a Computer Science Student <br>
+        Passionate about Front-end Development </p>
+        <button class="cta-btn" onclick="window.location='#projects'">View Projects</button>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>B.Sc. Computer Science student at Krishnasamy college of science arts& management for women .<br>
+        Interested in software development, web technologies, and data science.</p>
+        <div class="skills-list">
+            <span>Python</span>
+            <span>Java</span>
+            <span>C++</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Excel</span>
+            <span>SQL</span>
+        </div>
+    </section>
+
+    
+    <section id="resume">
+        <h2>Resume</h2>
+        <div class="resume">
+            <p><b>Education:</b><br>
+            B.Sc. Computer Science, [Krishnasamy college of science arts& management for women. ], [II-year]–Present</p>
+            <p><b>Certifications:</b><br>
+            [Nextgen-2024][CSC-2024]</p>
+            <p><b>Achievements:</b><br>
+            In athletic I am silver medalist </p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <div>
+            <div class="contact-links">
+                <a href="Selvapriyatamilselvan@gmail ">Email</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">GitHub</a>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
